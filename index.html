@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  
+  <!-- SEO Meta Tags -->
+  <title>Arrow Puzzle: Winding Paths Escape</title>
+  <meta name="description" content="Solve logic puzzles by guiding winding arrows off the board. Enjoy relaxing gameplay, progressive difficulty, and premium skins. Play Arrow Puzzle free on Poki!">
+  <meta name="keywords" content="arrow puzzle, logic game, brain training, slide puzzle, casual game, html5 games, poki, arrows, minimal puzzle">
+  <meta name="author" content="Lessmore Games">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arrow Puzzle: Winding Paths Escape">
+  <meta property="og:description" content="Clear the board by releasing winding arrows. Simple rules, challenging grids, and endless fun.">
+  <meta property="og:image" content="assets/og_image.png">
+  
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <!-- Poki SDK -->
+  <script src="https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="light-mode">
+  <div id="game-container">
+    <!-- Gameplay Canvas -->
+    <canvas id="game-canvas"></canvas>
+    
+    <!-- HTML Overlay for UI Screens -->
+    <div id="ui-container">
+      <!-- Loading Screen -->
+      <div id="loading-screen" class="ui-screen active">
+        <div class="loader-content">
+          <div class="logo">Arrow Puzzle</div>
+          <div class="loader-bar-container">
+            <div class="loader-bar" id="loader-bar"></div>
+          </div>
+          <div class="loader-status" id="loader-status">Loading SDK...</div>
+        </div>
+      </div>
+      
+      <!-- Screens are injected dynamically or hidden/shown via JS -->
+    </div>
+  </div>
+
+  <!-- Main JS Script -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
